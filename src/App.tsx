@@ -1,3 +1,10 @@
+// https://christopherkuan.github.io/Digital_Business_Card/
+
+// everytime change something "commit (below 4)" then run "npm run deploy" twice
+// git checkout main
+// git add .
+// git commit -m "Upload complete"
+// git push origin main
 import { useState } from 'react'
 import './App.css'
 import resume from './resume.pdf'
