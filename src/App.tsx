@@ -8,7 +8,7 @@ function App() {
   return (
     <div className="App">
       <div>
-        <img src="public/ProfilePic.png" className="pic" alt="profile pic" />
+        <img src="./ProfilePic.png" className="pic" alt="profile pic" />
       </div>
 
       <h1 className="name">Kuan Jun Hao</h1>
@@ -32,7 +32,7 @@ function App() {
                   rel="noreferrer"
                   style={{ color: "white", textDecoration: "none" }}
                 >
-                  <img src="public/linkedin.png" className="logo" alt="LinkedIn" />
+                  <img src="./linkedin.png" className="logo" alt="LinkedIn" />
                 </a>
               </td>
 
@@ -50,7 +50,7 @@ function App() {
               <td>
                 <a href="https://wa.me/60124983633" target="_blank" rel="noreferrer"
                 style={{ color: "white", textDecoration: "none" }}>
-                  <img src="public/whatsapp.png" className="logo" alt="Whatsapp" />
+                  <img src="./whatsapp.png" className="logo" alt="Whatsapp" />
                 </a>
               </td>
 
@@ -68,7 +68,7 @@ function App() {
                   className="email-trigger"
                   onClick={() => setShowEmailPopup(true)}
                 >
-                  <img src="public/email.png" className="logo" alt="Email" />
+                  <img src="./email.png" className="logo" alt="Email" />
                 </button>
               </td>
 
@@ -84,7 +84,7 @@ function App() {
               <td>
                 <a href={resume} target="_blank" rel="noreferrer"
                 style={{ color: "white", textDecoration: "none" }}>
-                  <img src="public/resume.png" className="logo" alt="Resume" />
+                  <img src="./resume.png" className="logo" alt="Resume" />
                 </a>
               </td>
 
