@@ -1,16 +1,12 @@
 import { useState } from 'react'
 import './App.css'
 import resume from './resume.pdf'
-import bg from "/background.png"
 
 function App() {
   const [showEmailPopup, setShowEmailPopup] = useState(false)
 
   return (
-    <div className="App"
-    style={{
-      backgroundImage:`url(${bg})`
-    }}>
+    <div className="App">
       <div>
         <img src="/ProfilePic.png" className="pic" alt="profile pic" />
       </div>
